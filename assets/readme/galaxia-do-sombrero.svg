@@ -1,0 +1,258 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1510" height="795" viewBox="0 0 1510 795" role="img" aria-labelledby="title desc">
+<title id="title">Galáxia do Sombrero em ASCII</title>
+<desc id="desc">As três camadas da arte do portfólio SG Studios, com perspectiva oscilante e três estrelas em órbita.</desc>
+<style>
+.scene{transform-origin:755px 397.5px;transform:rotate(-8deg);animation:pitch 9s ease-in-out infinite}
+.sky{animation:twinkle 5s ease-in-out infinite alternate}
+@keyframes pitch{0%,100%{transform:rotate(-8deg) scaleY(.84)}50%{transform:rotate(4deg) scaleY(1.04)}}
+@keyframes twinkle{from{opacity:.52}to{opacity:1}}
+@media(prefers-reduced-motion:reduce){.scene,.sky{animation:none}.orbits{display:none}}
+</style>
+<defs><radialGradient id="space"><stop stop-color="#191b38"/><stop offset="1" stop-color="#060811"/></radialGradient></defs>
+<rect width="1510" height="795" rx="32" fill="url(#space)"/>
+<g class="sky" fill="#cfdbff"><circle cx="115.9" cy="204.3" r="1.28" opacity="0.45"/>
+<circle cx="590.3" cy="642.1" r="1.11" opacity="0.75"/>
+<circle cx="491.9" cy="548.1" r="1.34" opacity="0.46"/>
+<circle cx="1003.5" cy="133.3" r="1.12" opacity="0.43"/>
+<circle cx="163.0" cy="508.9" r="1.61" opacity="0.57"/>
+<circle cx="243.9" cy="722.6" r="1.23" opacity="0.68"/>
+<circle cx="1316.4" cy="269.5" r="0.97" opacity="0.47"/>
+<circle cx="440.2" cy="200.2" r="0.97" opacity="0.62"/>
+<circle cx="399.8" cy="666.4" r="1.38" opacity="0.34"/>
+<circle cx="439.5" cy="485.3" r="0.75" opacity="0.32"/>
+<circle cx="1103.8" cy="714.6" r="1.83" opacity="0.68"/>
+<circle cx="702.3" cy="77.7" r="1.89" opacity="0.36"/>
+<circle cx="323.0" cy="463.3" r="1.20" opacity="0.36"/>
+<circle cx="1418.3" cy="146.1" r="1.26" opacity="0.73"/>
+<circle cx="596.8" cy="125.0" r="0.84" opacity="0.40"/>
+<circle cx="1074.4" cy="94.1" r="1.17" opacity="0.51"/>
+<circle cx="1311.7" cy="760.5" r="1.70" opacity="0.39"/>
+<circle cx="1259.4" cy="723.6" r="0.91" opacity="0.63"/>
+<circle cx="477.7" cy="482.4" r="1.28" opacity="0.72"/>
+<circle cx="351.1" cy="649.4" r="0.97" opacity="0.33"/>
+<circle cx="1295.0" cy="520.1" r="1.93" opacity="0.73"/>
+<circle cx="670.3" cy="311.9" r="1.91" opacity="0.54"/>
+<circle cx="373.8" cy="761.4" r="0.85" opacity="0.43"/>
+<circle cx="180.6" cy="751.9" r="1.56" opacity="0.44"/>
+<circle cx="988.4" cy="628.0" r="1.77" opacity="0.37"/>
+<circle cx="545.8" cy="167.1" r="1.21" opacity="0.33"/>
+<circle cx="755.4" cy="751.2" r="1.86" opacity="0.72"/>
+<circle cx="1179.2" cy="331.2" r="1.05" opacity="0.47"/>
+<circle cx="1453.2" cy="166.0" r="1.66" opacity="0.58"/>
+<circle cx="974.8" cy="224.9" r="1.95" opacity="0.69"/>
+<circle cx="495.8" cy="347.6" r="1.85" opacity="0.52"/>
+<circle cx="490.6" cy="284.6" r="1.70" opacity="0.43"/>
+<circle cx="210.4" cy="233.8" r="1.04" opacity="0.27"/>
+<circle cx="245.5" cy="657.7" r="1.51" opacity="0.61"/>
+<circle cx="215.0" cy="355.9" r="1.15" opacity="0.73"/>
+<circle cx="914.1" cy="260.1" r="1.82" opacity="0.45"/>
+<circle cx="369.1" cy="221.2" r="0.77" opacity="0.70"/>
+<circle cx="1081.6" cy="411.6" r="1.70" opacity="0.50"/>
+<circle cx="1285.6" cy="272.6" r="1.37" opacity="0.58"/>
+<circle cx="1234.4" cy="212.7" r="0.76" opacity="0.60"/>
+<circle cx="955.5" cy="120.5" r="1.51" opacity="0.29"/>
+<circle cx="972.2" cy="273.9" r="0.67" opacity="0.26"/>
+<circle cx="500.9" cy="597.4" r="1.21" opacity="0.78"/>
+<circle cx="1011.2" cy="452.3" r="1.28" opacity="0.56"/>
+<circle cx="257.7" cy="573.6" r="0.92" opacity="0.43"/>
+<circle cx="1299.5" cy="655.2" r="1.77" opacity="0.72"/>
+<circle cx="648.5" cy="616.1" r="1.45" opacity="0.46"/>
+<circle cx="1031.6" cy="180.7" r="1.45" opacity="0.59"/>
+<circle cx="615.0" cy="654.1" r="1.20" opacity="0.29"/>
+<circle cx="560.6" cy="126.3" r="1.66" opacity="0.63"/>
+<circle cx="840.3" cy="711.9" r="0.79" opacity="0.27"/>
+<circle cx="869.7" cy="558.6" r="0.96" opacity="0.62"/>
+<circle cx="193.8" cy="179.4" r="1.06" opacity="0.43"/>
+<circle cx="603.9" cy="750.9" r="1.71" opacity="0.26"/>
+<circle cx="1302.4" cy="148.4" r="0.80" opacity="0.49"/>
+<circle cx="784.2" cy="222.9" r="0.86" opacity="0.67"/>
+<circle cx="669.6" cy="513.2" r="0.68" opacity="0.35"/>
+<circle cx="1296.4" cy="582.2" r="1.27" opacity="0.65"/>
+<circle cx="934.8" cy="136.2" r="1.81" opacity="0.75"/>
+<circle cx="724.9" cy="618.8" r="0.70" opacity="0.52"/>
+<circle cx="449.1" cy="82.5" r="1.43" opacity="0.47"/>
+<circle cx="975.8" cy="505.7" r="1.34" opacity="0.58"/>
+<circle cx="655.4" cy="105.4" r="1.33" opacity="0.39"/>
+<circle cx="784.0" cy="762.4" r="0.92" opacity="0.63"/>
+<circle cx="905.6" cy="464.8" r="1.77" opacity="0.77"/>
+<circle cx="1240.2" cy="510.7" r="1.72" opacity="0.74"/>
+<circle cx="960.1" cy="772.6" r="1.62" opacity="0.39"/>
+<circle cx="202.1" cy="307.2" r="1.25" opacity="0.77"/>
+<circle cx="1047.3" cy="395.2" r="0.88" opacity="0.55"/>
+<circle cx="170.6" cy="493.2" r="0.75" opacity="0.74"/>
+<circle cx="928.3" cy="413.3" r="1.64" opacity="0.39"/>
+<circle cx="712.6" cy="346.8" r="1.85" opacity="0.35"/>
+<circle cx="860.7" cy="343.9" r="1.01" opacity="0.40"/>
+<circle cx="1457.7" cy="302.5" r="1.60" opacity="0.53"/>
+<circle cx="120.9" cy="194.0" r="0.72" opacity="0.62"/>
+<circle cx="1208.6" cy="442.1" r="1.67" opacity="0.34"/>
+<circle cx="317.2" cy="297.8" r="0.79" opacity="0.31"/>
+<circle cx="394.9" cy="543.9" r="1.59" opacity="0.71"/>
+<circle cx="478.3" cy="444.2" r="0.90" opacity="0.63"/>
+<circle cx="1087.7" cy="178.1" r="0.90" opacity="0.33"/>
+<circle cx="1270.1" cy="563.3" r="1.40" opacity="0.52"/>
+<circle cx="235.4" cy="360.4" r="1.07" opacity="0.60"/>
+<circle cx="988.1" cy="703.8" r="1.51" opacity="0.61"/>
+<circle cx="703.5" cy="721.5" r="1.95" opacity="0.44"/>
+<circle cx="677.3" cy="303.3" r="1.20" opacity="0.74"/>
+<circle cx="1076.4" cy="500.2" r="1.87" opacity="0.80"/>
+<circle cx="1029.0" cy="525.4" r="1.50" opacity="0.66"/>
+<circle cx="371.2" cy="337.5" r="1.44" opacity="0.59"/>
+<circle cx="1174.5" cy="604.2" r="0.66" opacity="0.43"/>
+<circle cx="310.9" cy="343.8" r="1.85" opacity="0.73"/>
+<circle cx="823.0" cy="276.1" r="1.80" opacity="0.55"/>
+<circle cx="820.0" cy="477.4" r="1.67" opacity="0.73"/>
+<circle cx="1405.5" cy="748.3" r="0.79" opacity="0.26"/>
+<circle cx="309.6" cy="216.1" r="1.17" opacity="0.58"/>
+<circle cx="440.6" cy="430.0" r="1.19" opacity="0.53"/>
+<circle cx="752.6" cy="540.4" r="1.24" opacity="0.69"/>
+<circle cx="811.9" cy="525.7" r="1.65" opacity="0.72"/>
+<circle cx="196.7" cy="678.9" r="0.73" opacity="0.54"/>
+<circle cx="253.4" cy="105.3" r="1.25" opacity="0.58"/>
+<circle cx="189.2" cy="186.2" r="1.34" opacity="0.40"/>
+<circle cx="85.1" cy="281.9" r="0.76" opacity="0.27"/>
+<circle cx="639.9" cy="312.6" r="1.93" opacity="0.53"/>
+<circle cx="1385.6" cy="131.5" r="0.92" opacity="0.74"/>
+<circle cx="919.5" cy="136.7" r="1.59" opacity="0.26"/>
+<circle cx="171.9" cy="209.8" r="0.68" opacity="0.57"/>
+<circle cx="1410.3" cy="293.9" r="1.25" opacity="0.54"/>
+<circle cx="381.8" cy="76.5" r="1.45" opacity="0.25"/>
+<circle cx="1170.3" cy="713.6" r="1.09" opacity="0.34"/>
+<circle cx="1280.9" cy="396.6" r="0.96" opacity="0.74"/>
+<circle cx="387.9" cy="667.4" r="1.66" opacity="0.37"/></g>
+<g class="scene">
+  <defs xmlns="http://www.w3.org/2000/svg">
+    <linearGradient id="layer0-ink" gradientUnits="userSpaceOnUse" x1="0" x2="1510">
+      <stop offset="0" stop-color="#877dce"/><stop offset="0.25" stop-color="#c4e9ff"/><stop offset="0.5" stop-color="#c1ddff"/><stop offset="0.75" stop-color="#c4e9ff"/><stop offset="1" stop-color="#877dce"/>
+    </linearGradient>
+  </defs>
+  <radialGradient xmlns="http://www.w3.org/2000/svg" id="layer0-halo">
+    <stop stop-color="#93caff" stop-opacity=".68"/><stop offset=".44" stop-color="#7495e4" stop-opacity=".25"/>
+    <stop offset=".74" stop-color="#6497e4" stop-opacity=".08"/><stop offset="1" stop-color="#7986ee" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient xmlns="http://www.w3.org/2000/svg" id="layer0-outer">
+    <stop stop-color="#142249"/><stop offset=".5" stop-color="#122346"/>
+    <stop offset=".69" stop-color="#a7d6ff" stop-opacity=".58"/><stop offset=".92" stop-color="#91e4ec" stop-opacity=".15"/>
+    <stop offset="1" stop-color="#a6dcff" stop-opacity="0"/>
+  </radialGradient>
+  <ellipse xmlns="http://www.w3.org/2000/svg" cx="755" cy="397" rx="425" ry="275" fill="url(#layer0-halo)"/>
+  <ellipse xmlns="http://www.w3.org/2000/svg" cx="755" cy="397" rx="755" ry="81" fill="url(#layer0-outer)"/>
+  <g xmlns="http://www.w3.org/2000/svg" font-family="monospace" font-weight="bold" font-size="16" fill="url(#layer0-ink)">
+    <text opacity="0.04" x="1336" y="42" textLength="10" lengthAdjust="spacingAndGlyphs">.</text>
+    <text opacity="0.10" x="619" y="72" textLength="220" lengthAdjust="spacingAndGlyphs">.                    .</text>
+    <text opacity="0.14" x="513" y="87" textLength="450" lengthAdjust="spacingAndGlyphs">.                              .            .</text>
+    <text opacity="0.19" x="873" y="102" textLength="140" lengthAdjust="spacingAndGlyphs">.   .        .</text>
+    <text opacity="0.24" x="432" y="117" textLength="350" lengthAdjust="spacingAndGlyphs">.                  .             ..</text>
+    <text opacity="0.29" x="460" y="132" textLength="430" lengthAdjust="spacingAndGlyphs">.                                         .</text>
+    <text opacity="0.35" x="628" y="147" textLength="350" lengthAdjust="spacingAndGlyphs">.     . .    .                    .</text>
+    <text opacity="0.41" x="484" y="162" textLength="460" lengthAdjust="spacingAndGlyphs">..               . .       ...   .       .   .</text>
+    <text opacity="0.47" x="578" y="177" textLength="600" lengthAdjust="spacingAndGlyphs">.      .                . .  .  .. .   ..                  .</text>
+    <text opacity="0.53" x="248" y="192" textLength="1010" lengthAdjust="spacingAndGlyphs">.          .             ... .   .. .      ...         .   .  . .  .    .        .      .           .</text>
+    <text opacity="0.60" x="452" y="207" textLength="540" lengthAdjust="spacingAndGlyphs">.           .   .    . .   ...  . .     .  .      .  .</text>
+    <text opacity="0.67" x="498" y="222" textLength="900" lengthAdjust="spacingAndGlyphs">.  .     ..  .... .....  .  ..   .  . . .                    .    .                      .</text>
+    <text opacity="0.74" x="315" y="237" textLength="700" lengthAdjust="spacingAndGlyphs">. ..           .    . .. .  .  ...  .. ...... .     . ..  .   . .    .</text>
+    <text opacity="0.82" x="323" y="252" textLength="880" lengthAdjust="spacingAndGlyphs">.           . ..    . ... . .. .....  .. .....  .....:.......  .     .  ...            .</text>
+    <text opacity="0.90" x="313" y="267" textLength="790" lengthAdjust="spacingAndGlyphs">.       .        ..     ..    . :...  ...::.....   . ......  .    ... .. .    .</text>
+    <text opacity="0.98" x="431" y="282" textLength="670" lengthAdjust="spacingAndGlyphs">. .    ...... .  ...:.: .. ... :.. :.  :......... ...  .      ..  .</text>
+    <text opacity="1.00" x="346" y="297" textLength="820" lengthAdjust="spacingAndGlyphs">.  .  .        .. . . :  ....:  -.: ..:. ..:...: . :..:..... .  ...... .     .   .</text>
+    <text opacity="1.00" x="188" y="312" textLength="1120" lengthAdjust="spacingAndGlyphs">.        .   .     ....  . : . .:...:.-.:....::-::..-.-:.:=-.-::-:.  -. :- ..:..:. ...:. ..  .  . . ..    .  . .</text>
+    <text opacity="1.00" x="80" y="327" textLength="1360" lengthAdjust="spacingAndGlyphs">. .   . .    ...   .:....: :.. :. --::::::::..=.-:-=-.-+: -.+++*::+:+:*.+.=.:==-:*--:+.=-:.:::--::::.:. ...:  ....  .. ..  .     .     .</text>
+    <text opacity="1.00" x="37" y="342" textLength="1410" lengthAdjust="spacingAndGlyphs">.  .   ....:::.:.::...-....=.--:=::#.#==-*=%*@#-+*.#@@*+@@@@%#@%%@@@@@#@@=@-@==+@*@#@#-%@@#:#=+@*+-:=*%.:.*.- ==:=-.::.-:.:-..... .... ... ..</text>
+    <text opacity="1.00" x="43" y="357" textLength="1440" lengthAdjust="spacingAndGlyphs">. . .:.-:::.:-.:-#=#:*-=#.*=:-@@%%@@@@@#@-*@@@@:@%@:@@:#%.*@+:*@%.:@-%=+-+-%*#-@=+:.@*#=+@@%@%@@#@@@%@@@=@*@#@=.*==#=%%*+-.+:--:=..:-::.:-. . ..</text>
+    <text opacity="1.00" x="34" y="372" textLength="1460" lengthAdjust="spacingAndGlyphs">. ..:+:-:=-:**+%:%*@*#@@@@@@@@#@@@+@.*%*-+=::-.---.  ..::..:.-.--.==--.-.---...=:+:.-:-..::-:----:-:-=:=:*:+%%+=-%#@@*@@@#*@#+@*=#+++%.-.:=:--.  .</text>
+    <text opacity="1.00" x="20" y="387" textLength="1460" lengthAdjust="spacingAndGlyphs">.. =++.+:.@-+@.-*@@#@%@@%+##*%.*:=:=. -.  . ..... :.. .- -:.-. .::::-:-:::.--:-=- :  -.:.-..:.:.:.....:.:. :::   :+:#:@@@=@@@@@:*@@-@%%#.+=#=+:-:.</text>
+    <text opacity="1.00" x="15" y="402" textLength="1450" lengthAdjust="spacingAndGlyphs">...:::= .=:.=. :.=.:--:=-. ...:.:::..- :.: ::.. ...::... . . :.:: ...:-.::- :--:.--:.. :..:... .:.......  ...::.... .--.:..=.---.+= .== .....::..</text>
+    <text opacity="1.00" x="24" y="417" textLength="1440" lengthAdjust="spacingAndGlyphs">... .-::-..- :-.:.-...  -::-::-.-:.::.-:.. .. .:.. :..::.::.:=.:::::. =:.=...::.:-:..:..-.. ....:...  :..  .-.:.-=:.::.:::-:=-==::.=:=::.-:--.:.</text>
+    <text opacity="1.00" x="29" y="432" textLength="1470" lengthAdjust="spacingAndGlyphs">..::..:-.-- -.=--.-.--=- .---.::-.:.-.::.-..:::=:::.:::.--::--=--:.-.:-:-:::.::  ..::..---:-..:: ..=-::--:::-.:--:-:=-=- :.=.-=-=.-.-:--.: -:.... .</text>
+    <text opacity="1.00" x="15" y="447" textLength="1480" lengthAdjust="spacingAndGlyphs">. ... :.:...:-.:...=-.=--=-:..+-.:--: .::+:-=.-.-==+:= ==+:*::=-.::*+-*-++*+-.+*.=--.+:+-=-*-+.=.. ..-.:-.+----==:.=::-..-:::-=.:--:-:-. ...::.  . .</text>
+    <text opacity="1.00" x="67" y="462" textLength="1370" lengthAdjust="spacingAndGlyphs">.  . .... : ..:.:.:-:.:.-:.--- =-.-:.-=...*==*-=+.-=+--..*+===-:.-+*==#-*--.:.-+--+=.#* -.-::-.+=---.=:-:.-=:...-. :.. :.....::.. . . . .</text>
+    <text opacity="1.00" x="164" y="477" textLength="1280" lengthAdjust="spacingAndGlyphs">. ..   . .. . ..:.... :..:.-::.::-=...-..:--=-=..==.:=:::.::-:+.==-:.-=::=-+=::.-.. -::= :.:..:::.::::.         .   . .        .</text>
+    <text opacity="1.00" x="195" y="492" textLength="1040" lengthAdjust="spacingAndGlyphs">.  .       .   . .  ..  ....... :: ::.:.:-:-: -..:.:=:.-::-: ::.--...:::::..:: . .  :. .  . ..    . .  .</text>
+    <text opacity="1.00" x="326" y="507" textLength="860" lengthAdjust="spacingAndGlyphs">..    .         .   ....:.  .... ::- ...  ::::..... ...:..:... ......... .  .  .    ..</text>
+    <text opacity="0.98" x="416" y="522" textLength="620" lengthAdjust="spacingAndGlyphs">..     .    . ....   . .::....:...:... .....  . . .....    . .</text>
+    <text opacity="0.90" x="220" y="537" textLength="900" lengthAdjust="spacingAndGlyphs">.                     .         .. .. .....  ..  :. : ............. .. .. . . .     ..  ..</text>
+    <text opacity="0.82" x="321" y="552" textLength="860" lengthAdjust="spacingAndGlyphs">.           .    .  . . .. .. ..  .. ..    ............. ...  ..      ..   .         .</text>
+    <text opacity="0.74" x="358" y="567" textLength="810" lengthAdjust="spacingAndGlyphs">.   . . .   . . .  .    ..  .    ....   .    . .....        .  .          .     .</text>
+    <text opacity="0.67" x="479" y="582" textLength="510" lengthAdjust="spacingAndGlyphs">.. .. ..    .    ..  . ..   . .  .    . ...   .   .</text>
+    <text opacity="0.60" x="371" y="597" textLength="660" lengthAdjust="spacingAndGlyphs">.         .          . . .  .. .. . ...   ...   . . ..   . .     .</text>
+    <text opacity="0.53" x="333" y="612" textLength="900" lengthAdjust="spacingAndGlyphs">.                ..  ..  .     .. .. . .      .    .     .            .                  .</text>
+    <text opacity="0.47" x="366" y="627" textLength="830" lengthAdjust="spacingAndGlyphs">.       .           ..        ..   . .  .     .   .  .. .      .    .             .</text>
+    <text opacity="0.41" x="420" y="642" textLength="590" lengthAdjust="spacingAndGlyphs">.. .              .          . .             ..     .     .</text>
+    <text opacity="0.35" x="571" y="657" textLength="310" lengthAdjust="spacingAndGlyphs">.         .     .            ..</text>
+    <text opacity="0.29" x="406" y="672" textLength="290" lengthAdjust="spacingAndGlyphs">.          .  .           . .</text>
+    <text opacity="0.24" x="383" y="687" textLength="480" lengthAdjust="spacingAndGlyphs">.      .              . .  .     .    . ..     .</text>
+    <text opacity="0.19" x="557" y="702" textLength="390" lengthAdjust="spacingAndGlyphs">.          .           .    .         .</text>
+    <text opacity="0.14" x="509" y="717" textLength="330" lengthAdjust="spacingAndGlyphs">.           .                   .</text>
+    <text opacity="0.10" x="586" y="732" textLength="10" lengthAdjust="spacingAndGlyphs">.</text>
+  </g>
+
+
+  <defs xmlns="http://www.w3.org/2000/svg">
+    <linearGradient id="layer1-ink" gradientUnits="userSpaceOnUse" x1="0" x2="1510">
+      <stop offset="0" stop-color="#7e8bed"/><stop offset="0.25" stop-color="#9adaff"/><stop offset="0.5" stop-color="#edf5ff"/><stop offset="0.75" stop-color="#9adaff"/><stop offset="1" stop-color="#7e8bed"/>
+    </linearGradient>
+  </defs>
+  <radialGradient xmlns="http://www.w3.org/2000/svg" id="layer1-nucleus">
+    <stop stop-color="#fff7f5"/><stop offset=".1" stop-color="#d9deff" stop-opacity=".94"/>
+    <stop offset=".34" stop-color="#90b0ff" stop-opacity=".67"/><stop offset=".72" stop-color="#6489ed" stop-opacity=".3"/>
+    <stop offset="1" stop-color="#4e8fe7" stop-opacity="0"/>
+  </radialGradient>
+  <ellipse xmlns="http://www.w3.org/2000/svg" cx="755" cy="397" rx="350" ry="120" fill="url(#layer1-nucleus)"/>
+  <ellipse xmlns="http://www.w3.org/2000/svg" cx="755" cy="397" rx="504" ry="40" fill="url(#layer1-nucleus)" opacity=".58"/>
+  <g xmlns="http://www.w3.org/2000/svg" font-family="monospace" font-weight="bold" font-size="16" fill="url(#layer1-ink)">
+    <text opacity="0.90" x="602" y="267" textLength="10" lengthAdjust="spacingAndGlyphs">.</text>
+    <text opacity="0.98" x="545" y="282" textLength="260" lengthAdjust="spacingAndGlyphs">.             ...     .  .</text>
+    <text opacity="1.00" x="532" y="297" textLength="430" lengthAdjust="spacingAndGlyphs">.   .      ..    .  .  ..    . . .   .    .</text>
+    <text opacity="1.00" x="294" y="312" textLength="890" lengthAdjust="spacingAndGlyphs">.              .         .    .. . ..   .. ......  .. .   .     . .          .          .</text>
+    <text opacity="1.00" x="351" y="327" textLength="690" lengthAdjust="spacingAndGlyphs">.          .      ..  . .. .... .: .:..: :-:.... .... ... .   . . . .</text>
+    <text opacity="1.00" x="115" y="342" textLength="1090" lengthAdjust="spacingAndGlyphs">.          .  .           .    . .  ... .::.:.....-::::::-.--::..:-:::--:..:..:..... .... . ..       .      .</text>
+    <text opacity="1.00" x="102" y="357" textLength="1140" lengthAdjust="spacingAndGlyphs">.                 ... . .       .... :.. ::.:..::::.=-+:=:-+-=#-%+%:*=#==+-:--=.:.::::..-.... .....    .. .     ..</text>
+    <text opacity="1.00" x="84" y="372" textLength="1320" lengthAdjust="spacingAndGlyphs">.    .             ....  ........ .  ..:-..::-.--=:+.=*=##=-==**%@@@@@@#%@*@%*=#::--::=::::.-.::.:.. . ..  .... ... .   .     .    .</text>
+    <text opacity="1.00" x="104" y="387" textLength="1260" lengthAdjust="spacingAndGlyphs">. .  ..      .  ..... .. .. :.:::.: ..==:=-=*-=-=:-##**@#=@%@@@#@@@@@@@@%@@+%+-%=+*-:-:=:-::..--::.: . .... ... .. .  .  .  ..</text>
+    <text opacity="1.00" x="66" y="402" textLength="1370" lengthAdjust="spacingAndGlyphs">.      . . .  . .....   . .:. :.....:.:-::==:==+**-#:=#=-#@#@@@@@@@@@@@@@%@@#@#@#%#%+==--.---=.-..:..:........... .. ... .. . .. .  .   .</text>
+    <text opacity="1.00" x="205" y="417" textLength="1130" lengthAdjust="spacingAndGlyphs">..    . . ...... .:..:-:.:.=-:-:==-=--=:+#++%*@#+@@@@@@@@@#@%@+=-:+*==+---=:---:.--..:.::.:..... .. .. ... .  ...</text>
+    <text opacity="1.00" x="66" y="432" textLength="1370" lengthAdjust="spacingAndGlyphs">.     ..    .     .... .  . ......:....:.:.::-:::-=.=+--*-*=@+*@@=@%@#@***-++#+--:--+--=::::::-:.::.........  .. .  . .     .    .      .</text>
+    <text opacity="1.00" x="58" y="447" textLength="1250" lengthAdjust="spacingAndGlyphs">.     .     ..       . .     .  .....  .....::..::::-.==-:+===-=-##@##++=:=*+=*=--:=:--:-:..:...... ... ..                  .</text>
+    <text opacity="1.00" x="197" y="462" textLength="1230" lengthAdjust="spacingAndGlyphs">.      .   .   . .  . .  . ........:.....::....::---:-=:==--:--:::.-:..:... .... .... . .  .. . .                    .    .</text>
+    <text opacity="1.00" x="299" y="477" textLength="890" lengthAdjust="spacingAndGlyphs">.    .    .      ..     . ..:.......:.:..:... :::.....:. . ....... ....     .    .  . . .</text>
+    <text opacity="1.00" x="500" y="492" textLength="860" lengthAdjust="spacingAndGlyphs">.        .   . ... .............  .. . ..    . .  .   .                              .</text>
+    <text opacity="1.00" x="516" y="507" textLength="710" lengthAdjust="spacingAndGlyphs">. .        ..     .   . . .  .  ..  . .  .    .          .            .</text>
+    <text opacity="0.98" x="623" y="522" textLength="390" lengthAdjust="spacingAndGlyphs">.         .  .  ..   .                .</text>
+    <text opacity="0.90" x="575" y="537" textLength="390" lengthAdjust="spacingAndGlyphs">.                                     .</text>
+    <text opacity="0.74" x="592" y="567" textLength="10" lengthAdjust="spacingAndGlyphs">.</text>
+  </g>
+
+
+  <defs xmlns="http://www.w3.org/2000/svg">
+    <linearGradient id="layer2-ink" gradientUnits="userSpaceOnUse" x1="0" x2="1510">
+      <stop offset="0" stop-color="#867aca"/><stop offset="0.25" stop-color="#c1ecff"/><stop offset="0.5" stop-color="#c5e4ff"/><stop offset="0.75" stop-color="#c1ecff"/><stop offset="1" stop-color="#867aca"/>
+    </linearGradient>
+  </defs>
+  <radialGradient xmlns="http://www.w3.org/2000/svg" id="layer2-dust">
+    <stop offset=".48" stop-color="#06142c" stop-opacity="0"/>
+    <stop offset=".57" stop-color="#07152e" stop-opacity=".76"/>
+    <stop offset=".69" stop-color="#9ed4ff" stop-opacity=".34"/>
+    <stop offset=".83" stop-color="#79baf7" stop-opacity=".11"/>
+    <stop offset="1" stop-color="#a1d3f9" stop-opacity="0"/>
+  </radialGradient>
+  <ellipse xmlns="http://www.w3.org/2000/svg" cx="755" cy="397" rx="750" ry="77" fill="url(#layer2-dust)"/>
+  <g xmlns="http://www.w3.org/2000/svg" font-family="monospace" font-weight="bold" font-size="16" fill="url(#layer2-ink)">
+    <text opacity="1.00" x="444" y="327" textLength="720" lengthAdjust="spacingAndGlyphs">. .  ..... .......::.-. .  ::::..::::.::.::..::.. .. ..   .  .     .   .</text>
+    <text opacity="1.00" x="198" y="342" textLength="1080" lengthAdjust="spacingAndGlyphs">.     .::......= .. :..:=:..=.-...:- .::.. .: ..::....:.....  ..:.. ::.. ::. -:-.-:=-..:- .--:=..-. ..:... .</text>
+    <text opacity="1.00" x="50" y="357" textLength="1340" lengthAdjust="spacingAndGlyphs">.        .:.:::----.-=:-. .:: . . ....                                                                   . ...:..  --. -=-+== ..:--:..</text>
+    <text opacity="1.00" x="12" y="372" textLength="1450" lengthAdjust="spacingAndGlyphs">.. ....:.:.:-- =:: ::.: .   .                                                                                         .. . .  ...- :.-=:-:: ... .</text>
+    <text opacity="1.00" x="8" y="387" textLength="1480" lengthAdjust="spacingAndGlyphs">...:.=.:.+:=----:....                                                                                                           . . ::- :.-==.:-....</text>
+    <text opacity="1.00" x="22" y="402" textLength="1480" lengthAdjust="spacingAndGlyphs">.:.:-.=#%*@=@.@=@-.@.@+-@-*==::.                                                                                 ....--#*@#*@+@##+@@:==:=+:=.%:=. ..</text>
+    <text opacity="1.00" x="17" y="417" textLength="1460" lengthAdjust="spacingAndGlyphs">. -..++*.=#:-*:.%*=*@-@@@-@*+ +..:..                                                                          .  :..+.+@@@@+@@@*@@=:::*.:##.=.=-..</text>
+    <text opacity="1.00" x="27" y="432" textLength="1450" lengthAdjust="spacingAndGlyphs">.  :-=:+:.:*+@=+#.-*@@#@@@+@==+%%@#=++.:-  ..                                                         ...:.+=@%#=@+@@:#@*@*%-@+:**++=%@= -=--:: .</text>
+    <text opacity="1.00" x="72" y="447" textLength="1370" lengthAdjust="spacingAndGlyphs">.  ::: :=.:.=+*+%:.::==@:+-@*-:@@#@*@@@@:#@@:*@:@@#.-:*:*+=+:.:.:.::.-.:=:=--.+==+-+.=@+@#+@@*@@@-=@@.@@=*%@*+-=+=@#-*%.+-..++=::::     .</text>
+    <text opacity="1.00" x="207" y="462" textLength="1060" lengthAdjust="spacingAndGlyphs">.  .:.  ::.++--.*.+-=.%*#-#@*+%.--#@-#:-=:--#:*@@.@@==.--++.@==%=@.@:*@:%#@*++==@.*+--=::+--+--=*.. =... .</text>
+    <text opacity="1.00" x="387" y="477" textLength="740" lengthAdjust="spacingAndGlyphs">. ..  .. .  :...: . -.-..=-.:-.:::.-::: =-=- .-==-.-.::::.:::. .   ...  ..</text>
+  </g>
+
+<g class="orbits">
+<ellipse cx="755" cy="398" rx="612" ry="223" fill="none" stroke="#e1c395" opacity=".18"/>
+<circle r="6" fill="#fff1d6"><animateMotion dur="13s" repeatCount="indefinite" path="M1367 398 A612 223 0 1 0 143 398 A612 223 0 1 0 1367 398"/></circle>
+<circle r="4.5" fill="#aed9ff"><animateMotion dur="13s" repeatCount="indefinite" path="M449 205 A612 223 0 1 0 1061 591 A612 223 0 1 0 449 205"/></circle>
+<circle r="4.5" fill="#e0c2ff"><animateMotion dur="13s" repeatCount="indefinite" path="M449 591 A612 223 0 1 0 1061 205 A612 223 0 1 0 449 591"/></circle>
+</g></g></svg>
