@@ -15,6 +15,10 @@ Desenvolvedor full-stack, estudante de Engenharia de Computação no CESUPA e cr
 - **Sistemas internos do IGH:** ferramentas para organizar doações e equipamentos no CRC e gerar certificados de cursos em lote.
 - **Singularidade:** experimento visual em ASCII com HTML, CSS e JavaScript. Uso Canvas 2D para desenhar um disco de acreção cuja perspectiva pode ser ajustada pelo visitante.
 
+## Singularidade
+
+<p><img src="assets/readme/singularidade.svg" alt="Singularidade em ASCII: um disco de acreção dourado e violeta em movimento em torno de um buraco negro." width="100%"></p>
+
 ## Galáxia do Sombrero
 
 <p><img src="assets/readme/galaxia-do-sombrero.svg" alt="Galáxia do Sombrero em arte ASCII, com três estrelas em órbita." width="100%"></p>
